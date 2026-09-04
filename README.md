@@ -1,70 +1,83 @@
+<div align="center">
+
 # Kavisri P
 
-### Aspiring Data Analyst | B.Sc. Computer Science with Data Analytics
+### Aspiring Data Analyst · Python · SQL · Excel · Power BI
 
-I am an entry-level Data Analyst focused on transforming raw data into clear insights and practical business recommendations. I work with Python, SQL, Excel, and Power BI to clean data, analyze trends, and communicate findings through visualizations.
+[![GitHub](https://img.shields.io/badge/GitHub-sriivak-181717?logo=github)](https://github.com/sriivak)
+[![Email](https://img.shields.io/badge/Email-kavisri132007%40gmail.com-EA4335?logo=gmail&logoColor=white)](mailto:kavisri132007@gmail.com)
 
-**Open to entry-level Data Analyst, Business Analyst, and Data Analytics Intern opportunities.**
+</div>
 
-## Technical Skills
+## About Me
 
-**Data analysis:** Python, Pandas, NumPy, SQL, Microsoft Excel  
-**Data visualization:** Power BI, Matplotlib, Seaborn  
-**Databases and querying:** SQL queries, joins, aggregations, CTEs  
-**Version control:** Git, GitHub, branching, pull requests  
-**Strengths:** Communication, teamwork, time management, adaptability, quick learning
+I am a B.Sc. Computer Science with Data Analytics student and aspiring Data Analyst. I use **Python, SQL, Excel, and Power BI** to clean data, identify trends, create clear visualizations, and turn findings into practical business recommendations.
 
-## Featured Projects
+> **Seeking:** Entry-Level Data Analyst, Business Analyst, or Data Analytics Intern opportunities.
 
-### [Sales Performance Analysis — SQL + Power BI](https://github.com/sriivak/data-analytics-portfolio/tree/main/01-sales-performance-sql)
+## Technical Toolkit
 
-Analyzed synthetic retail-order data to identify revenue and profit drivers by region, category, and month.
+**Analysis & programming**  
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-4D77CF?logo=numpy&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-336791?logo=postgresql&logoColor=white)
 
-- Built relational tables and used SQL joins, CTEs, aggregations, and profit calculations.
-- Prepared a dashboard-ready dataset for Power BI KPI cards and trend visualizations.
-- Demonstrated how sales performance can be converted into actionable category and regional recommendations.
+**Visualization & reporting**  
+![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?logo=microsoftexcel&logoColor=white) ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?logo=powerbi&logoColor=black) ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?logo=python&logoColor=white) ![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?logo=python&logoColor=white)
 
-**Tools:** SQL, SQLite, Power BI, CSV
+**Workflow**  
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?logo=visualstudiocode&logoColor=white)
 
-### [Customer Segmentation — Python + Pandas](https://github.com/sriivak/data-analytics-portfolio/tree/main/02-customer-segmentation-python)
+## Featured Portfolio Projects
 
-Segmented synthetic e-commerce customers using recency, order frequency, and total spend.
+### 01 · [Sales Performance Analysis](https://github.com/sriivak/data-analytics-portfolio/tree/main/01-sales-performance-sql)
 
-- Performed data-quality checks and created average-order-value features in Pandas.
-- Created explainable customer groups: Champion, At Risk, New, and Regular.
-- Visualized customer value and revenue contribution to support retention actions.
+**Business question:** Which regions, categories, and months drive sales and profit?
 
-**Tools:** Python, Pandas, Matplotlib, Seaborn
+- Analyzed synthetic retail-order data using SQL joins, CTEs, aggregations, and profit calculations.
+- Prepared a dashboard-ready dataset for Power BI KPI cards and trend analysis.
+- Converted transaction-level data into recommendations for category and regional performance.
 
-### [Personal Expense Dashboard — Excel + Power BI](https://github.com/sriivak/data-analytics-portfolio/tree/main/03-expense-dashboard-excel)
+`SQL` `SQLite` `Power BI` `CSV`
 
-> Note: This project uses synthetic data for portfolio demonstration.
+### 02 · [Customer Segmentation](https://github.com/sriivak/data-analytics-portfolio/tree/main/02-customer-segmentation-python)
 
-Built a budget-versus-actual expense analysis that makes monthly spending patterns and overspending areas easy to identify.
+**Business question:** Which customer groups need different retention actions?
 
-- Structured transaction-level data by date, category, payment method, and amount.
-- Designed an Excel workflow using tables, formulas, PivotTables, and charts.
-- Prepared clean CSV data that can also be used to create a Power BI dashboard.
+- Conducted data-quality checks and derived average-order-value features with Pandas.
+- Created explainable segments: Champion, At Risk, New, and Regular.
+- Visualized customer value and revenue contribution to support retention planning.
 
-**Tools:** Microsoft Excel, Power BI, CSV
+`Python` `Pandas` `Matplotlib` `Seaborn`
+
+### 03 · [Personal Expense Dashboard](https://github.com/sriivak/data-analytics-portfolio/tree/main/03-expense-dashboard-excel)
+
+**Business question:** Which expense categories are over budget each month?
+
+- Structured synthetic transaction data by date, category, payment method, and amount.
+- Created an Excel workflow with tables, formulas, PivotTables, and charts.
+- Prepared clean data for a budget-versus-actual Power BI dashboard.
+
+`Excel` `Power BI` `Data Cleaning` `CSV`
+
+> All portfolio projects use synthetic data for demonstration and do not contain personal or company-sensitive information.
 
 ## Education
 
-**B.Sc. Computer Science with Data Analytics** | 2024 – 2027  
-Vellalar College for Women (Autonomous)  
-Current score: 70%
+**B.Sc. Computer Science with Data Analytics** · 2024 – 2027  
+Vellalar College for Women (Autonomous) · Current score: **70%**
 
 ## Certifications
 
 - Internet of Google Apps
 - Web Intelligences and Security
 
-## Contact
+## Strengths
 
-- GitHub: [@sriivak](https://github.com/sriivak)
-- Email: [kavisri132007@gmail.com](mailto:kavisri132007@gmail.com)
-- LinkedIn: Add your LinkedIn profile URL here
+Communication · Teamwork · Time Management · Adaptability · Quick Learning
 
 ---
 
-*I am continuously building practical analytics projects and improving my skills in Python, SQL, Excel, and Power BI.*
+<div align="center">
+
+**Let’s connect:** [GitHub @sriivak](https://github.com/sriivak) · [Email me](mailto:kavisri132007@gmail.com)
+
+</div>
