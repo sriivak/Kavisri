@@ -13,7 +13,7 @@
 
 I am a B.Sc. Computer Science with Data Analytics student and aspiring Data Analyst. I use **Python, SQL, Excel, and Power BI** to clean data, identify trends, create clear visualizations, and turn findings into practical business recommendations.
 
-> **Seeking:** Entry-Level Data Analyst, Business Analyst, or Data Analytics Intern opportunities.
+> **Seeking:** Entry-Level Data Analyst, Business Analyst, or Data Analytics, AI, Cloud, DevOps Intern opportunities.
 
 ## Technical Toolkit
 
