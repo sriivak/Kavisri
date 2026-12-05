@@ -6,6 +6,8 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-sriivak-181717?logo=github)](https://github.com/sriivak)
 [![Email](https://img.shields.io/badge/Email-kavisri132007%40gmail.com-EA4335?logo=gmail&logoColor=white)](mailto:kavisri132007@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-kavisri-p-7a35a033a?logo=LinkedIn)](https://www.linkedin.com/in/kavisri-p-7a35a033a/).
+
 
 </div>
 
