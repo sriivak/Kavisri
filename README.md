@@ -97,7 +97,7 @@ Passionate about automation, continuous integration, continuous deployment, and 
 
 Vellalar College for Women (Autonomous)
 
-Current Score: 70%
+Current Score: 72%
 
 ## Certifications
 
