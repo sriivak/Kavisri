@@ -1,69 +1,103 @@
-<div align="center">
+ <div align="center">
 
 # Kavisri P
 
-### Aspiring Data Analyst · Python · SQL · Excel · Power BI
+### Aspiring DevOps Engineer | Linux | Docker | Jenkins | CI/CD
 
 [![GitHub](https://img.shields.io/badge/GitHub-sriivak-181717?logo=github)](https://github.com/sriivak)
 [![Email](https://img.shields.io/badge/Email-kavisri132007%40gmail.com-EA4335?logo=gmail&logoColor=white)](mailto:kavisri132007@gmail.com)
 
 </div>
 
-## About Me
+## Professional Summary
 
-I am a B.Sc. Computer Science with Data Analytics student and aspiring Data Analyst. I use **Python, SQL, Excel, and Power BI** to clean data, identify trends, create clear visualizations, and turn findings into practical business recommendations.
+Aspiring DevOps Engineer with a background in Computer Science and hands-on learning experience in Linux administration, Git, Docker, Jenkins, and CI/CD pipelines.
 
-> **Seeking:** Entry-Level Data Analyst, Business Analyst, or Data Analytics, AI, Cloud, DevOps Intern opportunities.
+Familiar with Linux commands, file permissions, package management, and Bash shell scripting. Practiced configuring Jenkins jobs, creating multi-stage pipelines using Groovy, building Java applications, and managing Docker images and containers.
 
-## Technical Toolkit
+Passionate about automation, continuous integration, continuous deployment, and learning modern DevOps practices.
 
-**Analysis & programming**  
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-4D77CF?logo=numpy&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-336791?logo=postgresql&logoColor=white)
+## Technical Skills
 
-**Visualization & reporting**  
-![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?logo=microsoftexcel&logoColor=white) ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?logo=powerbi&logoColor=black) ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?logo=python&logoColor=white) ![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?logo=python&logoColor=white)
+**Operating Systems**
+- Linux (CentOS)
+- Linux Commands
+- File and Directory Management
+- File Permissions
+- Package Management
+- Linux Boot Process
 
-**Workflow**  
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?logo=visualstudiocode&logoColor=white)
+**Version Control**
+- Git
+- GitHub
+- Repository Management
+- Branching and Merging
+- Commit and Push Operations
 
-## Featured Portfolio Projects
+**Containerization**
+- Docker
+- Dockerfile
+- Docker Images
+- Container Management
+- Image Building and Deployment
 
-### 01 · [Sales Performance Analysis](https://github.com/sriivak/data-analytics-portfolio/tree/main/01-sales-performance-sql)
+**CI/CD & Automation**
+- Jenkins
+- Jenkins Freestyle Jobs
+- Jenkins Pipeline
+- Groovy (Pipeline Basics)
+- CI/CD Concepts
+- Build and Deployment Automation
+- Execute Shell Build Steps
 
-**Business question:** Which regions, categories, and months drive sales and profit?
+**Scripting & Programming**
+- Bash Shell Scripting
+- Conditional Statements
+- For Loops
+- Java Fundamentals
 
-- Analyzed synthetic retail-order data using SQL joins, CTEs, aggregations, and profit calculations.
-- Prepared a dashboard-ready dataset for Power BI KPI cards and trend analysis.
-- Converted transaction-level data into recommendations for category and regional performance.
+**Development Tools**
+- Visual Studio Code
+- Linux Virtual Machine
+- GitHub
 
-`SQL` `SQLite` `Power BI` `CSV`
+## Hands-on Projects
 
-### 02 · [Customer Segmentation](https://github.com/sriivak/data-analytics-portfolio/tree/main/02-customer-segmentation-python)
+### 01. Java Application CI/CD Pipeline Using Jenkins and Docker
 
-**Business question:** Which customer groups need different retention actions?
+**GitHub Repository:** [java-hello-devops](https://github.com/DevNixOps/java-hello-devops)
 
-- Conducted data-quality checks and derived average-order-value features with Pandas.
-- Created explainable segments: Champion, At Risk, New, and Regular.
-- Visualized customer value and revenue contribution to support retention planning.
+- Set up Jenkins on a Linux virtual machine.
+- Configured Jenkins jobs to clone source code from GitHub.
+- Created multi-stage Jenkins pipelines using Groovy.
+- Automated application build processes using shell scripts.
+- Practiced building Java application artifacts.
+- Worked with Dockerfiles to build container images.
+- Practiced managing container images and running application containers.
+- Explored application deployment through Jenkins automation.
 
-`Python` `Pandas` `Matplotlib` `Seaborn`
+**Technologies:** Linux | Jenkins | Docker | Git | GitHub | Groovy | Bash | Java
 
-### 03 · [Personal Expense Dashboard](https://github.com/sriivak/data-analytics-portfolio/tree/main/03-expense-dashboard-excel)
+### 02. Linux Administration and Shell Scripting
 
-**Business question:** Which expense categories are over budget each month?
+- Practiced Linux directory and file management commands.
+- Worked with Linux file permissions.
+- Learned package management and Linux boot processes.
+- Practiced Bash scripting using if-else conditions and for loops.
+- Used grep and other commands for basic text processing.
+- Practiced Git operations directly from the Linux terminal.
 
-- Structured synthetic transaction data by date, category, payment method, and amount.
-- Created an Excel workflow with tables, formulas, PivotTables, and charts.
-- Prepared clean data for a budget-versus-actual Power BI dashboard.
-
-`Excel` `Power BI` `Data Cleaning` `CSV`
-
-> All portfolio projects use synthetic data for demonstration and do not contain personal or company-sensitive information.
+**Technologies:** Linux | Bash | Git | GitHub
 
 ## Education
 
-**B.Sc. Computer Science with Data Analytics** · 2024 – 2027  
-Vellalar College for Women (Autonomous) · Current score: **70%**
+**B.Sc. Computer Science with Data Analytics**
+
+2024 – 2027
+
+Vellalar College for Women (Autonomous)
+
+Current Score: 70%
 
 ## Certifications
 
@@ -72,12 +106,19 @@ Vellalar College for Women (Autonomous) · Current score: **70%**
 
 ## Strengths
 
-Communication · Teamwork · Time Management · Adaptability · Quick Learning
+- Problem Solving
+- Teamwork
+- Communication
+- Time Management
+- Adaptability
+- Quick Learning
 
 ---
 
 <div align="center">
 
-**Let’s connect:** [GitHub @sriivak](https://github.com/sriivak) · [Email me](mailto:kavisri132007@gmail.com)
+**Let's Connect**
+
+[GitHub @sriivak](https://github.com/sriivak) · [Email Me](mailto:kavisri132007@gmail.com)
 
 </div>
